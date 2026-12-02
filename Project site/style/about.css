@@ -1,0 +1,297 @@
+body {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  
+.marg{
+    margin: 0 auto;
+    width: 1200px;
+}
+
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    
+
+}
+
+
+
+.header-items {
+    display: flex;
+    align-items: center;
+    gap: 74px;
+    list-style: none;
+    
+    
+   
+}
+
+.About-h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 110px;
+    font-size: 50px;
+
+}
+
+.About-p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 110px;
+    
+
+}
+.About-main{
+    margin-bottom: 200px;
+}
+
+.page2_about-img{
+    margin-bottom: 144px;
+}
+
+/* <!-----------------------------------------------------------------------------------------achievement-----------------------------------------------> */
+.achievement{
+    margin-bottom: 200px;
+}
+
+.achievement-line1{
+    display: flex;
+    width: 50%;
+    width: 300px;
+    position: relative;
+    right: 335px;
+}
+.achievement-blue-block{
+    width: 252px;
+    height: 535px;
+    background-color: #2C3878;
+    position: absolute;
+    top: 1380px;
+    right: 220px;
+    display: flex;
+   justify-content: center;
+   
+   /* align-items: center; */
+}
+
+
+
+
+.achievement-block{
+
+ 
+    
+}
+.blue-block-text{
+  
+   position: absolute;
+   bottom: 3px;
+    color: white;
+    
+}
+.blue-block-text-h2{
+    gap: 5px;
+    font-weight: 400;
+    font-size: 50px;
+    margin-left: 44px;
+}
+
+/* <!-----------------------------------------------------------------------------------------service-page2-----------------------------------------------> */
+
+.service-page2{
+
+}
+
+
+.service-page2-line1{
+
+    width: 400px;
+position: relative;
+right: 330px;
+ bottom: 27px;
+}
+
+
+.service-page2-text1{
+    
+}
+
+.why-choose-us{
+    margin-bottom: 100px
+}
+.why-choose-us-h1{
+    color:rgb(71, 71, 71);
+}
+
+.why-choose-us-p{
+    color: #9C9C9C;
+}
+
+
+/* <!-----------------------------------------------------------------------------------------blocks-----------------------------------------------> */
+
+
+
+/*    
+.blocks3{
+    display: flex;
+    justify-content: space-around;
+    gap: 18px;
+   
+        display: flex;            
+        flex-direction:row;    
+        align-items: center;       
+        text-align: center;       
+        padding: 24px;            
+      
+      
+    
+    
+} */
+
+.krug1{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #D9D9D9;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+}
+/* 
+.block1{
+    display: flex;
+    justify-content: center;
+    background-color: #ffffff;
+    width: 388px;
+    height: 295px;
+    border: 1px solid  #f0f0f0;
+} */
+.text-block{
+color: #9C9C9C;
+
+}
+.title{
+    color: #333333;
+}
+  
+.footer-blue-div{
+    
+    color: #ffffff;
+    width: 1440px;
+    height: 203px;
+    background-color: #2C3878;
+}
+
+
+.blocks3 *{
+    
+    margin: 0;
+}
+
+.blocks3{
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 100px;
+    
+}
+.text-block{
+    margin: 12px;
+}
+
+.block1{
+    border: 1px solid black;
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+/* .footer-blue-div{
+    display: flex;
+    justify-content: center;
+} */
+
+
+.footer-blue-block{
+    width: 1440px;
+    height: 203px;
+background-color: #2C3878;
+margin-bottom: 100px;
+}
+.footer-blue-block-text{
+    position: relative;
+    top: 41px;
+    left: 120px;
+    color: white;
+}
+.footer-text-p{
+    position: relative;
+    bottom: 38px;
+    left: 888px;
+    color: #D9D9D9;
+}
+.contact-us-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 38px;
+    left: 888px;
+    width: 142px;
+    height: 39px;
+    background-color: white;
+}
+
+.contact-us-text{
+    
+
+}
+.footer-items{
+    position: relative;
+    left: 880px;
+    bottom:135px;
+}
+.footer-text-emal{
+    color: #D9D9D9;
+}
+.footer-text-enter{
+    font-size: 29px;
+    margin-bottom: 50px;
+}
+.line-footer{
+    position: relative;
+    right: 345px;
+    width: 500px;
+}
+.vector-footer{
+    position: relative;
+    bottom: 60px;
+    left: 478px;
+}
+.foolow-us-On{
+        display: flex;
+        align-items: center;
+        gap: 40px;         
+        position: relative;
+        bottom: 60px;
+        left: 1170px;
+}
+.foolow-us-On-text{
+    position: absolute;
+    top: -70px;
+    
+
+    font-size: 20px;
+}

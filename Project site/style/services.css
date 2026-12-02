@@ -1,0 +1,85 @@
+
+/* ---------------------------------------------------------------header------------------------------------------------ */
+body {
+    font-family: 'Poppins', sans-serif;
+  } 
+.marg{
+    margin: 0 auto;
+    width: 1200px;
+}
+.header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+.header-items {
+    display: flex;
+    align-items: center;
+    gap: 74px;
+    list-style: none;   
+}
+
+
+
+
+/* ---------------------------------------------------------------Services------------------------------------------------ */
+
+.services-h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* position: relative; */
+    top: 110px;
+    font-size: 50px;
+}
+
+.services-p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 110px;
+} 
+
+.living-room-img{
+   margin-bottom: 110px;
+   
+}
+.line1{
+    position: absolute;    
+    width: 400px;
+    top: 1014px;
+    left: 460px;
+    
+}
+
+
+
+.line1-achivment{
+ margin-bottom: 150px;   
+}
+
+.achivment1{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-bottom: 40px;
+    /* position: relative;
+    left */
+}   
+
+.achivment-p{
+    color: #9C9C9C;
+}
+
+/* -----------------------------------------------------product---------------------------------------------------------------------- */
+
+    .line-product{
+        width: 400px;
+        position: absolute;
+        top: 2399px;
+        left: 420px;
+    }
+    .product-main{
+
+    }
